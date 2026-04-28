@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "943462928604",
+    "firebase_url": "https://appmerca1a-default-rtdb.firebaseio.com",
+    "project_id": "appmerca1a",
+    "storage_bucket": "appmerca1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943462928604:android:84ef539ea4f5d6eb4fe419",
+        "android_client_info": {
+          "package_name": "com.example.appmerca1a"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFgZertNwLcb0NXPJrhWd2J8oN6PSR0r0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
